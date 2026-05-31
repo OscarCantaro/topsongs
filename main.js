@@ -7,7 +7,7 @@
 const tracks = [
   {
     rank: 1,
-    title: "Wonderwall - Remastered",
+    title: "Wonderwall",
     artist: "Oasis",
     preview: "https://p.scdn.co/mp3-preview/20284474537394c92c98e543b21efe174ff2599d.mp3",
     url: "https://open.spotify.com/track/5qqabIl2vWzo9ApSC317sa",
@@ -18,7 +18,7 @@ const tracks = [
     title: "Don't Speak",
     artist: "No Doubt",
     preview: "https://p.scdn.co/mp3-preview/7a931688bc452843a89fbd4d83fe2986a95c182e.mp3",
-    url: "https://open.spotify.com/track/6Je1gHbioKpHSOL9bGKMUt",
+    url: "https://open.spotify.com/intl-es/track/39JyKlUkRs3l73HQwwzhkb",
     accent: "var(--pink)"
   },
   {

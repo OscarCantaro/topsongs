@@ -1,122 +1,131 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Oscar — Top Songs 2025</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oscar — Top Songs 2025</title>
 
-  <!-- Favicon -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>"
+    />
 
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Courier+Prime:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
 
-  <!-- Styles -->
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ══ HERO ══ -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-grid"></div>
+      <div class="stars" id="stars"></div>
+      <div class="flares-layer" id="flaresLayer"></div>
+      <div id="orbsLayer"></div>
+      <div id="sparklesLayer"></div>
+      <div id="streaksLayer"></div>
 
-  <!-- ══ HERO ══ -->
-  <section class="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-grid"></div>
-    <div class="stars"        id="stars"></div>
-    <div class="flares-layer" id="flaresLayer"></div>
-    <div                      id="orbsLayer"></div>
-    <div                      id="sparklesLayer"></div>
-    <div                      id="streaksLayer"></div>
+      <div class="hero-inner">
+        <div class="badge">▶ NOW PLAYING • 2026</div>
+        <p class="hero-sub-label">♪ EL SOUNDTRACK DE</p>
+        <h1 class="oscar-name">OSCAR</h1>
+        <p class="top-songs-title">◈ MIS CANCIONES TOP 2025 ◈</p>
 
-    <div class="hero-inner">
-      <div class="badge">▶ NOW PLAYING • 2026</div>
-      <p class="hero-sub-label">♪ EL SOUNDTRACK DE</p>
-      <h1 class="oscar-name">OSCAR</h1>
-      <p class="top-songs-title">◈ TOP SONGS 2025 ◈</p>
-
-      <!-- Hero auto-player: Wonderwall #1 -->
-      <div class="hero-player">
-        <div class="hp-label">
-          <span class="hp-dot"></span>&nbsp;REPRODUCIENDO AHORA — #1
-        </div>
-        <div class="hp-track">Wonderwall - Remastered</div>
-        <div class="hp-artist">Oasis</div>
-        <div class="hp-controls">
-          <button class="hp-play-btn playing" id="heroBtn" aria-label="Detener reproducción">
-            <span class="play-tri"></span>
-            <span class="stop-sq"></span>
-          </button>
-          <div class="hp-progress-wrap">
-            <div class="hp-bar-bg">
-              <div class="hp-bar-fill" id="heroFill"></div>
-            </div>
-            <div class="hp-times">
-              <span class="hp-cur" id="heroCur">0:00</span>
-              <span class="hp-tot">0:30</span>
-            </div>
+        <!-- Hero auto-player: Wonderwall #1 -->
+        <div class="hero-player">
+          <div class="hp-label">
+            <span class="hp-dot"></span>&nbsp;REPRODUCIENDO AHORA — #1
           </div>
-          <a class="spotify-open-btn"
-             href="https://open.spotify.com/track/5qqabIl2vWzo9ApSC317sa"
-             target="_blank">
-            SPO<br>TIFY ▶
-          </a>
+          <div class="hp-track">Wonderwall</div>
+          <div class="hp-artist">Oasis</div>
+          <div class="hp-controls">
+            <button
+              class="hp-play-btn playing"
+              id="heroBtn"
+              aria-label="Detener reproducción"
+            >
+              <span class="play-tri"></span>
+              <span class="stop-sq"></span>
+            </button>
+            <div class="hp-progress-wrap">
+              <div class="hp-bar-bg">
+                <div class="hp-bar-fill" id="heroFill"></div>
+              </div>
+              <div class="hp-times">
+                <span class="hp-cur" id="heroCur">0:00</span>
+                <span class="hp-tot">0:30</span>
+              </div>
+            </div>
+            <a
+              class="spotify-open-btn"
+              href="https://open.spotify.com/track/5qqabIl2vWzo9ApSC317sa"
+              target="_blank"
+            >
+              SPOTIFY ▶
+            </a>
+          </div>
+        </div>
+
+        <p class="scroll-hint">▼ TUS TOP 10 ABAJO ▼</p>
+      </div>
+    </section>
+
+    <!-- ══ MARQUEE ══ -->
+    <div class="marquee-bar">
+      <span class="marquee-inner">
+        ★ OASIS ★ NO DOUBT ★ WHEATUS ★ THE CARDIGANS ★ BLINK-182 ★ RED HOT CHILI
+        PEPPERS ★ 4 NON BLONDES ★ BLUR ★ THE CRANBERRIES ★ CRAZY TOWN ★ TOP
+        SONGS 2025 DE OSCAR ★ PURO 90s ★ OASIS ★ NO DOUBT ★ WHEATUS ★
+      </span>
+    </div>
+
+    <!-- ══ TRACKS ══ -->
+    <div class="section-header">
+      <h2>TOP 10 DE OSCAR</h2>
+      <p>// CLICK ▶ PARA PREVIEW DE 30 SEG //</p>
+    </div>
+
+    <div class="tracks-grid" id="tracksGrid"></div>
+
+    <!-- ══ STATS ══ -->
+    <div class="stats-section">
+      <h2 class="stats-title">STATS DE OSCAR</h2>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-num">10</div>
+          <div class="stat-label">CANCIONES<br />TOP</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">10</div>
+          <div class="stat-label">ARTISTAS<br />ÚNICOS</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">90s</div>
+          <div class="stat-label">DÉCADA<br />FAVORITA</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">∞</div>
+          <div class="stat-label">PLAYS<br />EN 2025</div>
         </div>
       </div>
-
-      <p class="scroll-hint">▼ TUS TOP 10 ABAJO ▼</p>
     </div>
-  </section>
 
-  <!-- ══ MARQUEE ══ -->
-  <div class="marquee-bar">
-    <span class="marquee-inner">
-      ★ OASIS ★ NO DOUBT ★ WHEATUS ★ THE CARDIGANS ★ BLINK-182 ★
-      RED HOT CHILI PEPPERS ★ 4 NON BLONDES ★ BLUR ★ THE CRANBERRIES ★
-      CRAZY TOWN ★ TOP SONGS 2025 DE OSCAR ★ PURO 90s ★
-      OASIS ★ NO DOUBT ★ WHEATUS ★
-    </span>
-  </div>
-
-  <!-- ══ TRACKS ══ -->
-  <div class="section-header">
-    <h2>TOP 10 DE OSCAR</h2>
-    <p>// CLICK ▶ PARA PREVIEW DE 30 SEG //</p>
-  </div>
-
-  <div class="tracks-grid" id="tracksGrid"></div>
-
-  <!-- ══ STATS ══ -->
-  <div class="stats-section">
-    <h2 class="stats-title">STATS DE OSCAR</h2>
-    <div class="stats-grid">
-      <div class="stat-box">
-        <div class="stat-num">10</div>
-        <div class="stat-label">CANCIONES<br>TOP</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-num">10</div>
-        <div class="stat-label">ARTISTAS<br>ÚNICOS</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-num">90s</div>
-        <div class="stat-label">DÉCADA<br>FAVORITA</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-num">∞</div>
-        <div class="stat-label">PLAYS<br>EN 2025</div>
-      </div>
+    <!-- ══ FOOTER ══ -->
+    <div class="footer">
+      <div class="footer-logo">◈ SPOTIFY ◈</div>
+      <p class="footer-text">
+        EL SOUNDTRACK DE OSCAR • TOP SONGS 2025<br />
+        GENERATED WITH ♥ VIA CLAUDE AI • © 2026 ESTILO 90s
+      </p>
     </div>
-  </div>
 
-  <!-- ══ FOOTER ══ -->
-  <div class="footer">
-    <div class="footer-logo">◈ SPOTIFY ◈</div>
-    <p class="footer-text">
-      EL SOUNDTRACK DE OSCAR • TOP SONGS 2025<br>
-      GENERATED WITH ♥ VIA CLAUDE AI • © 2026 ESTILO 90s
-    </p>
-  </div>
-
-  <!-- JavaScript -->
-  <script src="main.js"></script>
-
-</body>
+    <!-- JavaScript -->
+    <script src="main.js"></script>
+  </body>
 </html>
